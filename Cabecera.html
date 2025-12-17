@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejandro Mora</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="navbar">
+    <div class="navbar-left">
+      <a href="formulario_consultas.php" class="nav-link">Inicio</a>
+
+      
+      <div class="dropdown" id="operacionesDropdown">
+        <a href="#" class="nav-link dropdown-trigger">
+          Operaciones <span class="dropdown-arrow">▼</span>
+        </a>
+        <div class="dropdown-menu">
+          <a href="insertar_datos.php" class="dropdown-item">Insertar</a>
+          <a href="filtrar.php" class="dropdown-item">Filtrar</a>
+          <a href="ordenar.php" class="dropdown-item">Ordenar</a>
+          <a href="borrar.php" class="dropdown-item">Borrar</a>
+          <a href="actualizar.php" class="dropdown-item">Actualizar</a>
+        </div>
+      </div>
+
+      <a href="logout.php" class="nav-link">Salir</a>
+    </div>
+
+    <div class="navbar-right">
+      <div class="search-box">
+        <input type="text" placeholder="Buscar" class="search-input">
+      </div>
+    </div>
+  </div>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="script.js"></script>
+</body>
+</html>
